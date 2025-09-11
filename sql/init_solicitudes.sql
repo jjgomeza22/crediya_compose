@@ -59,7 +59,7 @@ CREATE TABLE `solicitud` (
 /*Data for the table `solicitud` */
 
 insert  into `solicitud`(`id_solicitud`,`monto`,`plazo`,`email`,`id_tipo_prestamo`,`id_estado`) values 
-(2,1000000,48,'juan@mail.com',1,1),
+(2,1000000,48,'jjgomeza22@gmail.com',1,1),
 (3,1000000,48,'juan@mail.com',1,4),
 (4,1000000,48,'juan@mail.com',1,4),
 (5,1000000,48,'client@mail.com',1,2),

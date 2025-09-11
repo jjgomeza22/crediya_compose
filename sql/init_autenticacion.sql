@@ -65,7 +65,8 @@ insert  into `usuario`(`id_usuario`,`nombre`,`apellido`,`email`,`documento_ident
 (24,'admin','gomez','admin@mail.com','123456','3165436876',0,1,'1999-05-22','Mercedes','$2a$10$ZsLC0s.81fSiLjwJPTn01Onz0.s01ZKq.P32dDQJM6YaMPacklbCu'),
 (25,'advisor','gomez','advisor@mail.com','123456','3165436876',0,2,'1999-05-22','Mercedes','$2a$10$tI5mcEdjp7DK94dfunIceuIwV6m/v9ua4nexYDi08d0lMxjbfYUse'),
 (26,'client','gomez','client@mail.com','123456','3165436876',8500000,3,'1999-05-22','Mercedes','$2a$10$kurJheQPpkb4BZkYYFfKkevHiFAPLLmnji5rxPMOzMG1XkAIM9gVS'),
-(30,'juan','gomez','juan@mail.com','123456','3165436876',8500000,3,'1999-05-22','Mercedes','$2a$10$kurJheQPpkb4BZkYYFfKkevHiFAPLLmnji5rxPMOzMG1XkAIM9gVS');
+(27,'juan','aguirre','juan@mail.com','123456','3165436876',8500000,3,'1999-05-22','Mercedes','$2a$10$kurJheQPpkb4BZkYYFfKkevHiFAPLLmnji5rxPMOzMG1XkAIM9gVS'),
+(30,'juan','gomez','jjgomeza22@gmail.com','123456','3165436876',8500000,3,'1999-05-22','Mercedes','$2a$10$kurJheQPpkb4BZkYYFfKkevHiFAPLLmnji5rxPMOzMG1XkAIM9gVS');
 
 /*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
 /*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;

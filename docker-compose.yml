@@ -60,13 +60,29 @@ services:
       - CONF_ORIGINS=${APP_CONF_ORIGINS}
       - SQS_REGION=${APP_SQS_REGION}
       - SQS_QUEUE_URL=${APP_SQS_QUEUE_URL}
-      - AWS_ACCESS_KEY_ID=${APP_AWS_ACCESS_KEY_ID}
-      - AWS_SECRET_ACCESS_KEY=${APP_AWS_SECRET_ACCESS_KEY}
+      - AWS_ACCESS_KEY_ID=${AWS_ACCESS_KEY_ID}
+      - AWS_SECRET_ACCESS_KEY=${AWS_SECRET_ACCESS_KEY}
     ports:
       - 8081:${APP_PORT}
     depends_on:
       - db_application
       - authentication
+
+  reports:
+      image: reports:latest
+      restart: always
+      environment:
+        - PORT=${REPORTS_PORT}
+        - CONF_ORIGINS=${REPORTS_CONF_ORIGINS}
+        - REGION=${REPORTS_REGION}
+        - SQS_APPROVED_REPORT_URL=${REPORTS_SQS_APPROVED_REPORT_URL}
+        - AWS_ACCESS_KEY_ID=${AWS_ACCESS_KEY_ID}
+        - AWS_SECRET_ACCESS_KEY=${AWS_SECRET_ACCESS_KEY}
+      ports:
+        - 8082:${REPORTS_PORT}
+      depends_on:
+        - applications
+        - authentication
 
 volumes:
   db_authentication_data:
